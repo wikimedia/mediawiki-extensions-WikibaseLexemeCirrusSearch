@@ -213,7 +213,7 @@ class LexemeFulltextResult extends BaseResultsType {
 	public function transformElasticsearchResult( ResultSet $result ) {
 		$rawResults = $entityIds = [];
 		foreach ( $result->getResults() as $r ) {
-			$rawResultKey = spl_object_hash( $r );
+			$rawResultKey = spl_object_id( $r );
 			$sourceData = $r->getSource();
 			$entityId = EntitySearchUtils::parseOrNull( $sourceData['title'], $this->idParser );
 			if ( !$entityId ) {

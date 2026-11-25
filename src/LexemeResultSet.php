@@ -63,7 +63,7 @@ class LexemeResultSet extends BaseCirrusSearchResultSet {
 	 * @return LexemeResult|null
 	 */
 	protected function transformOneResult( Result $result ) {
-		$hash = spl_object_hash( $result );
+		$hash = spl_object_id( $result );
 		$raw = $this->rawResultsByHash[$hash] ?? null;
 		if ( $raw === null ) {
 			return null;
