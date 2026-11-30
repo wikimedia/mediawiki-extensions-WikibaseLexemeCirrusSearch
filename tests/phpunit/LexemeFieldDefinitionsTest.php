@@ -64,7 +64,7 @@ class LexemeFieldDefinitionsTest extends TestCase {
 		$typeDefs = new EntityTypeDefinitions( require __DIR__ . '/../../WikibaseSearch.entitytypes.repo.php' );
 
 		$settings = new SettingsArray( require __DIR__ . '/../../../Wikibase/repo/config/Wikibase.default.php' );
-		/** @var $lexemeFields LexemeFieldDefinitions */
+		/** @var LexemeFieldDefinitions $lexemeFields */
 		$lexemeFields = $typeDefs->get( EntityTypeDefinitions::SEARCH_FIELD_DEFINITIONS )['lexeme']( [ 'en', 'fr' ],
 			$settings );
 		self::assertArrayHasKey( 'statement_count', $lexemeFields->getFields() );
