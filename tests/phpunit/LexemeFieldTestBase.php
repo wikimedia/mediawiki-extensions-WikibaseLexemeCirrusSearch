@@ -17,7 +17,7 @@ abstract class LexemeFieldTestBase extends TestCase {
 	/**
 	 * @return array
 	 */
-	abstract protected static function provideTestData();
+	abstract public static function provideTestData();
 
 	/**
 	 * @param WikibaseIndexField $field
