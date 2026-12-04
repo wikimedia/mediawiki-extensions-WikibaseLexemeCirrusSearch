@@ -165,6 +165,7 @@ class LexemeSearchEntity implements EntitySearchHelper {
 
 		// Filter to fetch only given entity type
 		$query->addFilter( new Term( [ 'content_model' => LexemeContent::CONTENT_MODEL_ID ] ) );
+		$query->addMustNot( new Term( [ "page_type" => "redirect" ] ) );
 
 		return $query;
 	}
