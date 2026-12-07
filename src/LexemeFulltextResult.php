@@ -120,7 +120,8 @@ class LexemeFulltextResult extends BaseResultsType {
 			'type' => 'experimental',
 			'fragmenter' => "none",
 			'number_of_fragments' => 30,
-			'fragment_size' => 1000, // Hopefully this is enough
+			// Hopefully this is enough
+			'fragment_size' => 1000,
 			'options' => [
 				'skip_if_last_matched' => true,
 			],

@@ -104,7 +104,8 @@ class FormTermResult extends BaseResultsType {
 			'type' => 'experimental',
 			'fragmenter' => "none",
 			'number_of_fragments' => 30,
-			'fragment_size' => 1000, // Hopefully this is enough
+			// Hopefully this is enough
+			'fragment_size' => 1000,
 			'matched_fields' => [ 'lexeme_forms.representation.prefix' ],
 			'options' => [
 				'skip_if_last_matched' => true,

@@ -72,7 +72,8 @@ class LexemeCompletionSearchTest extends \MediaWikiIntegrationTestCase {
 		$search = $this->newEntitySearch( $this->getServiceContainer()->getLanguageFactory()->getLanguage( 'en' ) );
 		$elasticQuery = $search->getRankedSearchResults(
 			$term,
-			'test', /* not used so far */
+			// languageCode is unused at the moment
+			'test',
 			'lexeme',
 			10,
 			false
@@ -98,7 +99,8 @@ class LexemeCompletionSearchTest extends \MediaWikiIntegrationTestCase {
 		$search = $this->newFormSearch( $this->getServiceContainer()->getLanguageFactory()->getLanguage( 'en' ) );
 		$elasticQuery = $search->getRankedSearchResults(
 			$term,
-			'test', /* not used so far */
+			// languageCode is unused at the moment
+			'test',
 			'form',
 			10,
 			false
